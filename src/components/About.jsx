@@ -24,9 +24,9 @@ export default function About() {
               </h2>
 
               <p className="mt-5 text-[15px] leading-[1.78] text-[#475569]">
-                Crescent Study Centre, Mavoor is dedicated to helping students move beyond rote
-                memorization and develop genuine understanding. Our calm, structured classrooms
-                encourage curiosity, discipline, and steady academic growth.
+                Crescent Study Centre is committed to making quality education accessible and affordable to every student. Our focus is on creating a supportive learning environment where students can strengthen their fundamentals, develop confidence, and achieve their academic goals.
+
+                Through student-centred teaching, dedicated academic support, and structured learning programmes, we strive to make learning more meaningful, effective, and accessible.
               </p>
               <p className="mt-4 text-[15px] leading-[1.78] text-[#475569]">
                 With experienced educators and thoughtfully sized batches, every learner receives

@@ -1,6 +1,6 @@
 import { MessageCircle } from 'lucide-react'
 
-const WHATSAPP_URL = `https://wa.me/919876543210?text=${encodeURIComponent(
+const WHATSAPP_URL = `https://wa.me/918157930567?text=${encodeURIComponent(
   'Hello Crescent Study Centre Mavoor, I would like to enquire about admissions.'
 )}`
 

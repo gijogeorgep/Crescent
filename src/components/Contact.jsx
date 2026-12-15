@@ -11,7 +11,7 @@ import {
 } from 'lucide-react'
 import Reveal from './Reveal'
 
-const WHATSAPP_NUMBER = '919876543210'
+const WHATSAPP_NUMBER = '918157930567'
 
 const CONTACT_ITEMS = [
   {
@@ -23,8 +23,8 @@ const CONTACT_ITEMS = [
   {
     icon: Phone,
     label: 'Call Admissions',
-    value: '+91 98765 43210  ·  Mon–Sat',
-    href: 'tel:+919876543210',
+    value: '+91 81579 30567  ·  Mon–Sat',
+    href: 'tel:+918157930567',
   },
   {
     icon: Mail,
@@ -199,7 +199,7 @@ export default function Contact() {
                       required
                       value={form.phone}
                       onChange={handleChange}
-                      placeholder="e.g. +91 98765 43210"
+                      placeholder="e.g. +91 81579 30567"
                       className="mt-1.5 w-full rounded-[5px] border border-[#D8E2EC] bg-white px-3.5 py-2.5 text-[13.5px] text-[#0B1F3A] placeholder:text-[#8E9EAF] focus:border-[#1F5A96] focus:outline-none focus:ring-2 focus:ring-[#1F5A96]/15"
                     />
                   </div>

@@ -1,10 +1,10 @@
 import { ArrowUpRight, BookOpenCheck, CalendarClock, GraduationCap, Users } from 'lucide-react'
 
 const HERO_DOCK_ITEMS = [
-  { icon: Users, value: '1200+', label: 'Students Guided' },
+  { icon: Users, value: '100+', label: 'Students Guided' },
   { icon: GraduationCap, value: '15+', label: 'Expert Mentors' },
   { icon: BookOpenCheck, value: 'Class 9 & 10', label: 'CBSE & NCERT Focus' },
-  { icon: CalendarClock, value: 'Mon – Sat', label: 'Flexible Batch Timings' },
+  { icon: CalendarClock, value: 'Regular & Holiday Batch', label: 'Flexible Batch Timings' },
 ]
 
 export default function Hero() {
@@ -24,7 +24,7 @@ export default function Hero() {
         }}
       >
         <img
-          src={`${import.meta.env.BASE_URL}images/hero-sketch.jpg`}
+          src={`${import.meta.env.BASE_URL}images/hero-bg-vector.jpg`}
           alt=""
           aria-hidden="true"
           className="h-full w-full object-cover object-center opacity-40 mix-blend-multiply sm:opacity-55 lg:opacity-85"
@@ -95,10 +95,10 @@ export default function Hero() {
                 <Icon className="h-4.5 w-4.5" />
               </div>
               <div className="min-w-0">
-                <div className="logo-gradient-text truncate font-display text-[17px] font-extrabold leading-tight sm:text-[19px]">
+                <div className="logo-gradient-text font-display text-[15.5px] font-extrabold leading-snug sm:text-[18px]">
                   {value}
                 </div>
-                <div className="mt-0.5 truncate text-[11.5px] font-medium text-[#475569]">
+                <div className="mt-0.5 text-[11.5px] font-medium leading-snug text-[#475569]">
                   {label}
                 </div>
               </div>
