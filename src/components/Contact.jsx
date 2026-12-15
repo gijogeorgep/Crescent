@@ -23,7 +23,7 @@ const CONTACT_ITEMS = [
   {
     icon: Phone,
     label: 'Call Admissions',
-    value: '+91 81579 30567  ·  Mon–Sat',
+    value: '+91 81579 30567  ·  9 AM to 9 PM',
     href: 'tel:+918157930567',
   },
   {

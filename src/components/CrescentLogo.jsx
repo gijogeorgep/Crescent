@@ -52,7 +52,7 @@ export default function CrescentLogo({ variant = 'dark' }) {
             isLight ? 'text-[#94A8BF]' : 'text-[#5E6E82]'
           }`}
         >
-          Tuition Centre
+          Study Centre
         </div>
       </div>
     </a>
