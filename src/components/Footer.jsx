@@ -79,12 +79,6 @@ export default function Footer() {
         <div className="mt-12 flex flex-col items-start justify-between gap-4 border-t border-[#DCE7F5] pt-6 text-[11.5px] text-[#5E6E82] sm:flex-row sm:items-center">
           <p>© 2026 Crescent Study Centre, Mavoor. All rights reserved.</p>
           <div className="flex flex-wrap items-center gap-5">
-            <a href="#contact" className="transition-colors hover:text-[#1F5A96]">
-              Privacy Policy
-            </a>
-            <a href="#contact" className="transition-colors hover:text-[#1F5A96]">
-              Terms of Service
-            </a>
             <button
               type="button"
               onClick={scrollToTop}
