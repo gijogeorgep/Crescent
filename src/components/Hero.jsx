@@ -15,21 +15,21 @@ export default function Hero() {
     >
       {/* Blended classroom sketch artwork directly in the hero background (all screen sizes) */}
       <div
-        className="pointer-events-none absolute inset-0 overflow-hidden lg:inset-y-0 lg:left-auto lg:right-0 lg:w-[66%]"
+        className="pointer-events-none absolute inset-x-0 top-0 overflow-hidden lg:inset-y-0 lg:left-auto lg:right-0 lg:w-[66%]"
         style={{
           WebkitMaskImage:
-            'radial-gradient(ellipse 92% 90% at 62% 45%, rgba(0,0,0,0.95) 40%, transparent 98%)',
+            'radial-gradient(ellipse 96% 92% at 55% 42%, rgba(0,0,0,0.95) 45%, transparent 98%)',
           maskImage:
-            'radial-gradient(ellipse 92% 90% at 62% 45%, rgba(0,0,0,0.95) 40%, transparent 98%)',
+            'radial-gradient(ellipse 96% 92% at 55% 42%, rgba(0,0,0,0.95) 45%, transparent 98%)',
         }}
       >
         <img
           src={`${import.meta.env.BASE_URL}images/hero-bg-vector.jpg`}
           alt=""
           aria-hidden="true"
-          className="h-full w-full object-cover object-center opacity-40 mix-blend-multiply sm:opacity-55 lg:opacity-85"
+          className="h-[340px] w-full object-cover object-[68%_32%] opacity-65 mix-blend-multiply sm:h-[400px] sm:opacity-75 lg:h-full lg:object-center lg:opacity-85"
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-[#EEF6FF]/75 via-[#E1EEFD]/45 to-[#D2E6FC]/80 lg:bg-gradient-to-r lg:from-[#E8F2FE] lg:via-[#E1EEFD]/40 lg:to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-b from-[#EEF6FF]/65 via-[#E1EEFD]/30 to-[#D2E6FC]/95 lg:bg-gradient-to-r lg:from-[#E8F2FE] lg:via-[#E1EEFD]/40 lg:to-transparent" />
       </div>
 
       {/* Soft ambient sky-blue glows */}
