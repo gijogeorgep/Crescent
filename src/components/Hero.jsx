@@ -24,7 +24,7 @@ export default function Hero() {
         }}
       >
         <img
-          src="/images/hero-sketch.jpg"
+          src={`${import.meta.env.BASE_URL}images/hero-sketch.jpg`}
           alt=""
           aria-hidden="true"
           className="h-full w-full object-cover object-center opacity-40 mix-blend-multiply sm:opacity-55 lg:opacity-85"

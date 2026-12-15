@@ -8,7 +8,7 @@ export default function CrescentLogo({ variant = 'dark' }) {
         className="inline-flex h-14 items-center overflow-hidden focus:outline-none sm:h-16"
       >
         <img
-          src="/crescent_logo.png"
+          src={`${import.meta.env.BASE_URL}crescent_logo.png`}
           alt="Crescent Study Centre Mavoor"
           className="h-40 w-40 max-w-none shrink-0 object-contain mix-blend-multiply sm:h-48 sm:w-48"
         />

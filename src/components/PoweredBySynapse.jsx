@@ -35,7 +35,7 @@ export default function PoweredBySynapse() {
 
               <div className="mt-5 flex justify-center">
                 <img
-                  src="/crescent_logo_synapse.png"
+                  src={`${import.meta.env.BASE_URL}crescent_logo_synapse.png`}
                   alt="Crescent Study Centre powered by Synapse Edu Hub"
                   className="h-16 w-auto object-contain mix-blend-multiply sm:h-20"
                 />
@@ -102,7 +102,7 @@ export default function PoweredBySynapse() {
               className="group relative flex w-full flex-col justify-between overflow-hidden rounded-[22px] bg-gradient-to-br from-[#0B2A5B] via-[#1F5A96] to-[#3495E6] p-6 text-white shadow-xl shadow-[#1F5A96]/20 transition-transform duration-200 hover:-translate-y-1 sm:p-7"
             >
               <img
-                src="/synapse_y_logo.png"
+                src={`${import.meta.env.BASE_URL}synapse_y_logo.png`}
                 alt=""
                 aria-hidden="true"
                 className="pointer-events-none absolute -bottom-8 -right-6 h-40 w-auto opacity-15 brightness-0 invert transition-transform duration-300 group-hover:scale-105"
@@ -111,7 +111,7 @@ export default function PoweredBySynapse() {
               <div className="relative z-10 flex items-center gap-3">
                 <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-[12px] border border-white/25 bg-white/15 backdrop-blur-sm">
                   <img
-                    src="/synapse_y_logo.png"
+                    src={`${import.meta.env.BASE_URL}synapse_y_logo.png`}
                     alt="Synapse Edu Hub logo"
                     className="h-6 w-auto object-contain brightness-0 invert"
                   />

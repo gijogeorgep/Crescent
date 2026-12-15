@@ -4,7 +4,7 @@ import tailwindcss from '@tailwindcss/vite'
 
 
 export default defineConfig({
-  base: '/crescent-tuition/',
+  base: '/Crescent/',
   plugins: [react(), tailwindcss()],
 })
 

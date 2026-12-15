@@ -5,7 +5,7 @@ import Reveal from './Reveal'
 const GALLERY_ITEMS = [
   {
     id: 'learning-together',
-    src: '/images/hero-classroom.jpg',
+    src: `${import.meta.env.BASE_URL}images/hero-classroom.jpg`,
     label: 'Learning Together',
     alt: 'Small batch classroom session with interactive teaching at Crescent Tuition',
     caption: 'Interactive small-batch sessions focused on deep understanding and active participation.',
@@ -13,14 +13,14 @@ const GALLERY_ITEMS = [
   },
   {
     id: 'self-study',
-    src: '/images/library-aisle.jpg',
+    src: `${import.meta.env.BASE_URL}images/library-aisle.jpg`,
     label: 'Focused Self-Study',
     alt: 'Student walking through the quiet library aisle lined with reference books',
     caption: 'Quiet reference library encouraging independent reading and concentrated revision.',
   },
   {
     id: 'study-spaces',
-    src: '/images/empty-classroom.jpg',
+    src: `${import.meta.env.BASE_URL}images/empty-classroom.jpg`,
     label: 'Study Spaces',
     alt: 'Clean, sunlit classroom prepared for focused academic coaching',
     caption: 'Bright, well-organized classrooms designed for distraction-free learning.',
