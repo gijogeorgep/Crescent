@@ -5,12 +5,12 @@ export default function CrescentLogo({ variant = 'dark' }) {
     return (
       <a
         href="#home"
-        className="inline-flex h-14 items-center overflow-hidden focus:outline-none sm:h-16"
+        className="inline-flex items-center focus:outline-none"
       >
         <img
-          src={`${import.meta.env.BASE_URL}crescent_logo.png`}
-          alt="Crescent Study Centre Mavoor"
-          className="h-40 w-40 max-w-none shrink-0 object-contain mix-blend-multiply sm:h-48 sm:w-48"
+          src={`${import.meta.env.BASE_URL}logo.png`}
+          alt="Crescent Study Centre - Powered by Synapse Edu Hub"
+          className="h-11 w-auto shrink-0 object-contain sm:h-12"
         />
       </a>
     )

@@ -29,8 +29,8 @@ const CONTACT_ITEMS = [
   {
     icon: Mail,
     label: 'Email Us',
-    value: 'admissions@crescenttuition.edu',
-    href: 'mailto:admissions@crescenttuition.edu',
+    value: 'crescentstudycenter@gmail.com',
+    href: 'mailto:crescentstudycenter@gmail.com',
   },
   {
     icon: Clock,
@@ -110,7 +110,7 @@ export default function Contact() {
                 Chat on WhatsApp
               </a>
               <a
-                href="https://www.google.com/maps/search/?api=1&query=Crescent+Study+Centre+Gwalior+Rayons+Building+Main+Road+Opposite+UCO+Bank+Mavoor+Kozhikode+Kerala+673661"
+                href="https://www.google.com/maps?cid=18216515739874825774"
                 target="_blank"
                 rel="noreferrer"
                 className="flex h-[54px] items-center justify-center gap-2 rounded-[6px] border border-[#DCE7F5] bg-[#EEF4FB] px-4 text-[12.5px] font-medium text-[#3D6898] transition-colors hover:bg-[#E2ECF8]"
@@ -281,6 +281,19 @@ export default function Contact() {
                 </p>
               </form>
             )}
+          </div>
+        </Reveal>
+
+        <Reveal delay={120} className="mt-10">
+          <div className="glass-panel overflow-hidden rounded-[22px] p-2">
+            <iframe
+              title="Crescent Study Centre Location"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3913.010120629123!2d75.9531011!3d11.260665399999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba645c5d46c52df%3A0xfcce108cd88d162e!2sCRESCENT%20STUDY%20CENTRE!5e0!3m2!1sen!2sin!4v1797344862466!5m2!1sen!2sin"
+              className="h-[300px] w-full rounded-[16px] border-0 sm:h-[380px]"
+              allowFullScreen
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+            />
           </div>
         </Reveal>
       </div>

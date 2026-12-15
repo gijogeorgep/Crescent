@@ -4,9 +4,7 @@ import Reveal from './Reveal'
 const CAMPUS_ADDRESS =
   '2nd Floor, Gwalior Rayons Building, Main Road, Opposite UCO Bank, Mavoor, Kozhikode, Kerala – 673661'
 
-const MAPS_URL = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
-  'Crescent Study Centre, Gwalior Rayons Building, Main Road, Opposite UCO Bank, Mavoor, Kozhikode, Kerala 673661'
-)}`
+const MAPS_URL = 'https://www.google.com/maps?cid=18216515739874825774'
 
 export default function About() {
   return (
