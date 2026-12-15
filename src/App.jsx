@@ -6,6 +6,7 @@ import Programs from './components/Programs'
 import WhyChooseUs from './components/WhyChooseUs'
 import FacultyBanner from './components/FacultyBanner'
 import Gallery from './components/Gallery'
+import StudentReviews from './components/StudentReviews'
 import CtaBanner from './components/CtaBanner'
 import Contact from './components/Contact'
 import Footer from './components/Footer'
@@ -38,6 +39,7 @@ export default function App() {
           <WhyChooseUs />
           <FacultyBanner />
           <Gallery />
+          <StudentReviews />
           <CtaBanner />
           <Contact />
         </main>
