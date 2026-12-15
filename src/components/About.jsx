@@ -97,7 +97,8 @@ export default function About() {
             <div>
               <h3 className="font-display text-[17px] font-bold text-[#0B1F3A]">Our Vision</h3>
               <p className="mt-1.5 text-[13.5px] leading-relaxed text-[#546478]">
-                To nurture confident, independent thinkers prepared for every academic milestone.
+                To become a trusted centre of learning that empowers every student to achieve their
+                potential.
               </p>
             </div>
           </div>
@@ -109,8 +110,8 @@ export default function About() {
             <div>
               <h3 className="font-display text-[17px] font-bold text-[#0B1F3A]">Our Mission</h3>
               <p className="mt-1.5 text-[13.5px] leading-relaxed text-[#546478]">
-                To deliver structured mentoring that strengthens fundamentals and inspires
-                excellence.
+                To make quality education affordable and accessible to every student through strong
+                foundations and meaningful learning.
               </p>
             </div>
           </div>

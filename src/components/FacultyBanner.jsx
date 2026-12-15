@@ -24,13 +24,7 @@ export default function FacultyBanner() {
               believes in their potential. Our faculty brings subject mastery together with
               personal care to turn daily lessons into lasting progress.
             </p>
-            <a
-              href="#contact"
-              className="mt-4 inline-flex items-center gap-1.5 text-[13px] font-semibold text-[#1F5A96] transition-colors hover:text-[#0B1F3A]"
-            >
-              Meet Our Faculty
-              <ArrowUpRight className="h-3.5 w-3.5" />
-            </a>
+
           </div>
         </Reveal>
       </div>

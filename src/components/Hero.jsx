@@ -50,10 +50,10 @@ export default function Hero() {
           {/* Left Editorial Content */}
           <div className="lg:col-span-6">
             <h1 className="animate-hero-1 font-display text-[42px] font-extrabold leading-[1.05] tracking-[-0.03em] text-[#0B1F3A] sm:text-[54px] lg:text-[62px]">
-              Where Clarity
+              Quality Education.
               <br />
-              Turns Into{' '}
-              <span className="logo-gradient-text">Confidence.</span>
+              Within Everyone&apos;s{' '}
+              <span className="logo-gradient-text">Reach.</span>
             </h1>
 
             <p className="animate-hero-2 mt-5 max-w-[470px] text-[15.5px] leading-[1.75] text-[#3B4E66]">

@@ -53,8 +53,21 @@ export default function Contact() {
     setForm((prev) => ({ ...prev, [e.target.name]: e.target.value }))
   }
 
+  const buildWhatsAppUrl = () => {
+    const text = [
+      'Hello Crescent Study Centre Mavoor,',
+      `Name: ${form.name}`,
+      `Phone: ${form.phone}`,
+      `Email: ${form.email}`,
+      `Class/Course: ${form.grade}`,
+      `Message: ${form.message || 'Admission enquiry'}`,
+    ].join('\n')
+    return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`
+  }
+
   const handleSubmit = (e) => {
     e.preventDefault()
+    window.open(buildWhatsAppUrl(), '_blank', 'noopener,noreferrer')
     setSubmitted(true)
   }
 
@@ -142,15 +155,13 @@ export default function Contact() {
                 </p>
                 <div className="mt-4 flex flex-wrap items-center gap-4">
                   <a
-                    href={`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
-                      `Hello Crescent Study Centre Mavoor,\nName: ${form.name}\nPhone: ${form.phone}\nClass/Course: ${form.grade}\nMessage: ${form.message || 'Admission enquiry'}`
-                    )}`}
+                    href={buildWhatsAppUrl()}
                     target="_blank"
                     rel="noreferrer"
                     className="inline-flex items-center gap-1.5 rounded-[5px] bg-[#1F5A96] px-4 py-2 text-[12.5px] font-semibold text-white transition-colors hover:bg-[#174778]"
                   >
                     <MessageCircle className="h-3.5 w-3.5" />
-                    Also Send on WhatsApp
+                    Open WhatsApp Again
                   </a>
                   <button
                     type="button"
@@ -271,7 +282,8 @@ export default function Contact() {
                   type="submit"
                   className="logo-gradient-btn inline-flex w-full items-center justify-center gap-2 rounded-full px-6 py-3.5 text-[13.5px] font-semibold transition-all hover:-translate-y-0.5"
                 >
-                  Send Enquiry
+                  <MessageCircle className="h-4 w-4" />
+                  Send Enquiry on WhatsApp
                   <ArrowUpRight className="h-4 w-4" />
                 </button>
 
