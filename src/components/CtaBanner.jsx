@@ -5,7 +5,7 @@ export default function CtaBanner() {
   return (
     <section className="py-12 lg:py-16">
       <div className="mx-auto max-w-[1200px] px-5 sm:px-8">
-        <Reveal className="glass-panel flex flex-col items-start justify-between gap-6 rounded-[24px] p-8 md:flex-row md:items-center md:p-10">
+        <Reveal className="glass-panel flex flex-col items-start justify-between gap-6 rounded-[24px] border-[#F59E0B]/25 bg-gradient-to-r from-[#FFF9EE]/90 via-white/85 to-[#EBF3FE]/90 p-8 md:flex-row md:items-center md:p-10">
           <div>
             <span className="eyebrow text-[#3D6898]">Ready to Begin?</span>
             <h2 className="mt-3 font-display text-[28px] font-bold leading-[1.18] tracking-[-0.02em] text-[#0B1F3A] sm:text-[34px]">

@@ -90,7 +90,7 @@ export default function Contact() {
             <div className="mt-7 space-y-5">
               {CONTACT_ITEMS.map(({ icon: Icon, label, value, href }) => (
                 <div key={label} className="flex items-start gap-3.5">
-                  <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-[5px] bg-[#EEF4FB] text-[#1F5A96]">
+                  <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-[5px] border border-[#F59E0B]/25 bg-gradient-to-br from-white to-[#FFFBEB] text-[#D97706]">
                     <Icon className="h-4 w-4" />
                   </div>
                   <div>
@@ -183,7 +183,7 @@ export default function Contact() {
                       htmlFor="name"
                       className="block text-[12px] font-semibold text-[#0B1F3A]"
                     >
-                      Parent / Student Name <span className="text-[#1F5A96]">*</span>
+                      Parent / Student Name <span className="text-[#D97706]">*</span>
                     </label>
                     <input
                       id="name"
@@ -201,7 +201,7 @@ export default function Contact() {
                       htmlFor="phone"
                       className="block text-[12px] font-semibold text-[#0B1F3A]"
                     >
-                      Phone Number <span className="text-[#1F5A96]">*</span>
+                      Phone Number <span className="text-[#D97706]">*</span>
                     </label>
                     <input
                       id="phone"
@@ -222,7 +222,7 @@ export default function Contact() {
                       htmlFor="email"
                       className="block text-[12px] font-semibold text-[#0B1F3A]"
                     >
-                      Email Address <span className="text-[#1F5A96]">*</span>
+                      Email Address <span className="text-[#D97706]">*</span>
                     </label>
                     <input
                       id="email"
@@ -240,7 +240,7 @@ export default function Contact() {
                       htmlFor="grade"
                       className="block text-[12px] font-semibold text-[#0B1F3A]"
                     >
-                      Class / Grade / Course <span className="text-[#1F5A96]">*</span>
+                      Class / Grade / Course <span className="text-[#D97706]">*</span>
                     </label>
                     <select
                       id="grade"

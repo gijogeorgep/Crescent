@@ -91,7 +91,7 @@ export default function About() {
         {/* Bottom Bento Row: Vision & Mission */}
         <Reveal delay={180} className="mt-6 grid gap-6 md:grid-cols-2">
           <div className="glass-panel flex items-start gap-4 rounded-[22px] p-6 sm:p-7">
-            <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-[14px] bg-white text-[#1F5A96] shadow-xs">
+            <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-[14px] border border-[#F59E0B]/25 bg-gradient-to-br from-white to-[#FFFBEB] text-[#D97706] shadow-xs">
               <Eye className="h-5 w-5" />
             </div>
             <div>
@@ -104,7 +104,7 @@ export default function About() {
           </div>
 
           <div className="glass-panel flex items-start gap-4 rounded-[22px] p-6 sm:p-7">
-            <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-[14px] bg-white text-[#1F5A96] shadow-xs">
+            <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-[14px] border border-[#F59E0B]/25 bg-gradient-to-br from-white to-[#FFFBEB] text-[#D97706] shadow-xs">
               <Target className="h-5 w-5" />
             </div>
             <div>

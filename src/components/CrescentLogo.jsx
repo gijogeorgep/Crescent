@@ -8,9 +8,9 @@ export default function CrescentLogo({ variant = 'dark' }) {
         className="inline-flex items-center focus:outline-none"
       >
         <img
-          src={`${import.meta.env.BASE_URL}logo.png`}
+          src={`${import.meta.env.BASE_URL}logo_goldenblue_xmas_bgremoved.png`}
           alt="Crescent Study Centre - Powered by Synapse Edu Hub"
-          className="h-11 w-auto shrink-0 object-contain sm:h-12"
+          className="h-12 w-auto shrink-0 object-contain sm:h-14"
         />
       </a>
     )

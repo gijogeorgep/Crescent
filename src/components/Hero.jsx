@@ -1,17 +1,73 @@
+import { useEffect, useRef, useState } from 'react'
 import { ArrowUpRight, BookOpenCheck, CalendarClock, GraduationCap, Users } from 'lucide-react'
 
 const HERO_DOCK_ITEMS = [
-  { icon: Users, value: '100+', label: 'Students Guided' },
-  { icon: GraduationCap, value: '15+', label: 'Expert Mentors' },
+  { icon: Users, value: '100+', target: 100, suffix: '+', label: 'Students Guided' },
+  { icon: GraduationCap, value: '15+', target: 15, suffix: '+', label: 'Expert Mentors' },
   { icon: BookOpenCheck, value: 'Class 9 & 10', label: 'CBSE & NCERT Focus' },
   { icon: CalendarClock, value: 'Regular & Holiday Batch', label: 'Flexible Batch Timings' },
 ]
 
+function CountUp({ target, suffix = '', started }) {
+  const [count, setCount] = useState(0)
+
+  useEffect(() => {
+    if (!started) return
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      setCount(target)
+      return
+    }
+
+    let rafId
+    const duration = 1400
+    const startTime = performance.now()
+
+    const tick = (now) => {
+      const progress = Math.min((now - startTime) / duration, 1)
+      const eased = 1 - Math.pow(1 - progress, 3)
+      setCount(Math.round(eased * target))
+      if (progress < 1) {
+        rafId = requestAnimationFrame(tick)
+      }
+    }
+
+    rafId = requestAnimationFrame(tick)
+    return () => cancelAnimationFrame(rafId)
+  }, [started, target])
+
+  return (
+    <span className="tabular-nums">
+      {count}
+      {suffix}
+    </span>
+  )
+}
+
 export default function Hero() {
+  const dockRef = useRef(null)
+  const [dockVisible, setDockVisible] = useState(false)
+
+  useEffect(() => {
+    const el = dockRef.current
+    if (!el) return
+
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setDockVisible(true)
+          observer.disconnect()
+        }
+      },
+      { threshold: 0.25 }
+    )
+
+    observer.observe(el)
+    return () => observer.disconnect()
+  }, [])
   return (
     <section
       id="home"
-      className="relative overflow-hidden bg-gradient-to-br from-[#EEF6FF] via-[#E1EEFD] to-[#D2E6FC] pb-10 pt-10 sm:pb-14 sm:pt-14 lg:pb-16 lg:pt-16"
+      className="relative overflow-hidden bg-gradient-to-br from-[#FFF9EE] via-[#EBF3FE] to-[#D4E6FC] pb-10 pt-10 sm:pb-14 sm:pt-14 lg:pb-16 lg:pt-16"
     >
       {/* Blended classroom sketch artwork directly in the hero background (all screen sizes) */}
       <div
@@ -27,9 +83,16 @@ export default function Hero() {
           src={`${import.meta.env.BASE_URL}images/hero-bg-vector.jpg`}
           alt=""
           aria-hidden="true"
-          className="h-[340px] w-full object-cover object-[68%_32%] opacity-65 mix-blend-multiply sm:h-[400px] sm:opacity-75 lg:h-full lg:object-center lg:opacity-85"
+          className="h-[340px] w-full object-cover object-[68%_32%] opacity-65 mix-blend-multiply sepia-[0.35] saturate-[1.35] sm:h-[400px] sm:opacity-75 lg:h-full lg:object-center lg:opacity-85"
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-[#EEF6FF]/65 via-[#E1EEFD]/30 to-[#D2E6FC]/95 lg:bg-gradient-to-r lg:from-[#E8F2FE] lg:via-[#E1EEFD]/40 lg:to-transparent" />
+        <div
+          className="absolute inset-0 mix-blend-color"
+          style={{
+            background:
+              'linear-gradient(135deg, rgba(245, 158, 11, 0.28) 0%, rgba(31, 90, 150, 0.22) 100%)',
+          }}
+        />
+        <div className="absolute inset-0 bg-gradient-to-b from-[#FFF9EE]/65 via-[#EBF3FE]/30 to-[#D4E6FC]/95 lg:bg-gradient-to-r lg:from-[#FFF9EE]/90 lg:via-[#F4F6FB]/45 lg:to-transparent" />
       </div>
 
       {/* Soft ambient sky-blue glows */}
@@ -38,9 +101,9 @@ export default function Hero() {
         style={{ background: 'radial-gradient(circle, #95C6FA 0%, transparent 70%)' }}
       />
       <div
-        className="animate-float-slow pointer-events-none absolute bottom-10 left-[4%] h-[340px] w-[340px] rounded-full opacity-45 blur-3xl"
+        className="animate-float-slow pointer-events-none absolute bottom-10 left-[4%] h-[360px] w-[360px] rounded-full opacity-70 blur-3xl"
         style={{
-          background: 'radial-gradient(circle, #B9DAFD 0%, transparent 70%)',
+          background: 'radial-gradient(circle, rgba(245, 158, 11, 0.28) 0%, transparent 70%)',
           animationDelay: '2.5s',
         }}
       />
@@ -76,7 +139,7 @@ export default function Hero() {
               </a>
               <a
                 href="#contact"
-                className="glass-panel inline-flex items-center gap-2 rounded-full px-6 py-3.5 text-[14px] font-semibold text-[#0B1F3A] transition-all hover:-translate-y-0.5 hover:bg-white"
+                className="glass-panel inline-flex items-center gap-2 rounded-full border-[#F59E0B]/35 px-6 py-3.5 text-[14px] font-semibold text-[#0B1F3A] transition-all hover:-translate-y-0.5 hover:border-[#F59E0B]/60 hover:bg-white"
               >
                 Book Free Demo Class
               </a>
@@ -85,18 +148,25 @@ export default function Hero() {
         </div>
 
         {/* Full-width Frosted Glass Highlight Dock */}
-        <div className="glass-panel animate-hero-4 mt-10 grid grid-cols-2 divide-y divide-[#DCE7F5]/80 rounded-[22px] p-2 sm:mt-12 md:grid-cols-4 md:divide-x md:divide-y-0">
-          {HERO_DOCK_ITEMS.map(({ icon: Icon, value, label }) => (
+        <div
+          ref={dockRef}
+          className="glass-panel animate-hero-4 mt-10 grid grid-cols-2 divide-y divide-[#DCE7F5]/80 rounded-[22px] p-2 sm:mt-12 md:grid-cols-4 md:divide-x md:divide-y-0"
+        >
+          {HERO_DOCK_ITEMS.map(({ icon: Icon, value, target, suffix, label }) => (
             <div
               key={label}
               className="flex items-center gap-3.5 px-4 py-3.5 sm:px-5 sm:py-4"
             >
-              <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-[12px] bg-white text-[#1F5A96] shadow-xs">
+              <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-[12px] border border-[#F59E0B]/25 bg-gradient-to-br from-white to-[#FFFBEB] text-[#D97706] shadow-xs">
                 <Icon className="h-4.5 w-4.5" />
               </div>
               <div className="min-w-0">
                 <div className="logo-gradient-text font-display text-[15.5px] font-extrabold leading-snug sm:text-[18px]">
-                  {value}
+                  {target !== undefined ? (
+                    <CountUp target={target} suffix={suffix} started={dockVisible} />
+                  ) : (
+                    value
+                  )}
                 </div>
                 <div className="mt-0.5 text-[11.5px] font-medium leading-snug text-[#475569]">
                   {label}

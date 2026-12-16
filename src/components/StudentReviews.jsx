@@ -65,15 +65,15 @@ function ReviewCard({ name, batch, initials, avatar, quote, expanded, onToggle }
     <article className="glass-panel flex h-full flex-col justify-between rounded-[20px] p-6 transition-all duration-300 hover:-translate-y-1 hover:border-[#95C6FA]/85">
       <div>
         <div className="flex items-center justify-between">
-          <div className="flex items-center gap-1 text-[#1F5A96]" aria-label="5 out of 5 stars">
+          <div className="flex items-center gap-1 text-[#F59E0B]" aria-label="5 out of 5 stars">
             {Array.from({ length: 5 }).map((_, starIdx) => (
               <Star
                 key={starIdx}
-                className="h-3.5 w-3.5 fill-[#1F5A96] text-[#1F5A96]"
+                className="h-3.5 w-3.5 fill-[#F59E0B] text-[#F59E0B]"
               />
             ))}
           </div>
-          <Quote className="h-4 w-4 text-[#95C6FA]" />
+          <Quote className="h-4 w-4 text-[#F59E0B]/45" />
         </div>
 
         <p
@@ -242,8 +242,8 @@ export default function StudentReviews() {
                     }}
                     className={`h-2 rounded-full transition-all duration-300 ${
                       activeDot === dotIdx
-                        ? 'w-6 bg-[#1F5A96]'
-                        : 'w-2 bg-[#C8DAF0] hover:bg-[#95C6FA]'
+                        ? 'w-6 bg-gradient-to-r from-[#062451] to-[#F59E0B]'
+                        : 'w-2 bg-[#C8DAF0] hover:bg-[#F59E0B]/60'
                     }`}
                   />
                 ))}

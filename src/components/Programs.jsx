@@ -58,7 +58,7 @@ export default function Programs() {
               {BOARDS.map((board) => (
                 <span
                   key={board}
-                  className="rounded-full border border-[#C9DAEE] bg-white px-2.5 py-1 text-[11px] font-semibold text-[#1F5A96]"
+                  className="rounded-full border border-[#F59E0B]/30 bg-[#FFF9EE] px-2.5 py-1 text-[11px] font-semibold text-[#062451]"
                 >
                   {board}
                 </span>
@@ -72,7 +72,7 @@ export default function Programs() {
             <Reveal key={number} delay={idx * 100} className="flex">
               <article className="glass-panel group flex w-full flex-col overflow-hidden rounded-[20px] transition-all duration-200 hover:-translate-y-1">
                 <div className="flex items-center justify-between border-b border-white/80 bg-white/45 px-6 py-5">
-                  <div className="flex h-10 w-10 items-center justify-center rounded-[10px] bg-white text-[#1F5A96] shadow-xs">
+                  <div className="flex h-10 w-10 items-center justify-center rounded-[10px] border border-[#F59E0B]/25 bg-gradient-to-br from-white to-[#FFFBEB] text-[#D97706] shadow-xs">
                     <Icon className="h-5 w-5" />
                   </div>
                   <span className="logo-gradient-text font-display text-[28px] font-bold tracking-tight opacity-75">
@@ -92,7 +92,7 @@ export default function Programs() {
                   <ul className="mt-4 space-y-1.5 border-t border-[#F1F5F9] pt-3.5 text-[12px] font-medium text-[#3D4E63]">
                     {highlights.map((item) => (
                       <li key={item} className="flex items-center gap-2">
-                        <span className="h-1.5 w-1.5 rounded-full bg-[#1F5A96]" />
+                        <span className="h-1.5 w-1.5 rounded-full bg-[#F59E0B]" />
                         {item}
                       </li>
                     ))}

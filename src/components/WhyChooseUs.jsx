@@ -70,7 +70,7 @@ export default function WhyChooseUs() {
               delay={(idx % 3) * 80}
               className="glass-panel flex items-start gap-4 rounded-[18px] p-5 transition-transform duration-200 hover:-translate-y-0.5"
             >
-              <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-[10px] bg-white text-[#1F5A96] shadow-xs">
+              <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-[10px] border border-[#F59E0B]/25 bg-gradient-to-br from-white to-[#FFFBEB] text-[#D97706] shadow-xs">
                 <Icon className="h-[18px] w-[18px]" />
               </div>
               <div>

@@ -39,8 +39,8 @@ export default function Navbar() {
       <header
         className={`sticky top-0 z-50 w-full transition-all duration-300 ${
           scrolled
-            ? 'border-b border-[#C8DFF8]/70 bg-[#E6F1FE]/85 shadow-sm shadow-[#0B1F3A]/5 backdrop-blur-xl'
-            : 'border-b border-transparent bg-gradient-to-r from-[#EEF6FF]/90 via-[#E6F1FE]/90 to-[#DCEBFD]/90 backdrop-blur-md'
+            ? 'border-b border-[#F59E0B]/20 bg-gradient-to-r from-[#FFF9EE]/90 via-[#EEF5FE]/90 to-[#E2EEFC]/90 shadow-sm shadow-[#0B1F3A]/5 backdrop-blur-xl'
+            : 'border-b border-transparent bg-gradient-to-r from-[#FFF9EE]/95 via-[#F4F7FC]/92 to-[#E4EFFD]/92 backdrop-blur-md'
         }`}
       >
         <div className="mx-auto flex h-[78px] max-w-[1200px] items-center justify-between px-5 sm:px-8">
@@ -49,7 +49,7 @@ export default function Navbar() {
           {/* Centered Frosted Glass Pill Navigation */}
           <nav
             aria-label="Primary navigation"
-            className="glass-subtle hidden items-center gap-1 rounded-full p-1.5 shadow-xs lg:flex"
+            className="glass-subtle hidden items-center gap-1 rounded-full border-[#F59E0B]/25 bg-white/65 p-1.5 shadow-xs lg:flex"
           >
             {NAV_LINKS.map((link) => {
               const isActive = activeHref === link.href
@@ -60,8 +60,8 @@ export default function Navbar() {
                   onClick={() => setActiveHref(link.href)}
                   className={`rounded-full px-4 py-1.5 text-[13px] font-semibold transition-all duration-200 ${
                     isActive
-                      ? 'bg-white text-[#1F5A96] shadow-xs'
-                      : 'text-[#334863] hover:bg-white/60 hover:text-[#0B1F3A]'
+                      ? 'bg-white text-[#062451] shadow-xs ring-1 ring-[#F59E0B]/45'
+                      : 'text-[#334863] hover:bg-[#FFF9EE]/80 hover:text-[#062451]'
                   }`}
                 >
                   {link.label}
@@ -83,7 +83,7 @@ export default function Navbar() {
           <button
             type="button"
             onClick={() => setMobileOpen((prev) => !prev)}
-            className="glass-panel relative inline-flex h-10 w-10 items-center justify-center rounded-full text-[#0B1F3A] transition-transform duration-200 active:scale-95 lg:hidden"
+            className="glass-panel relative inline-flex h-10 w-10 items-center justify-center rounded-full border-[#F59E0B]/30 text-[#062451] transition-transform duration-200 active:scale-95 lg:hidden"
             aria-label="Toggle navigation menu"
             aria-expanded={mobileOpen}
           >
@@ -137,14 +137,14 @@ export default function Navbar() {
                     : 'translate-x-12 scale-95 opacity-0'
                 } ${
                   isActive
-                    ? 'border-white bg-white text-[#1F5A96]'
-                    : 'border-white/80 bg-white/85 text-[#0B1F3A] hover:bg-white'
+                    ? 'border-[#F59E0B]/60 bg-gradient-to-r from-[#FFF9EE] to-white text-[#062451]'
+                    : 'border-[#F59E0B]/20 bg-white/90 text-[#062451] hover:border-[#F59E0B]/45 hover:bg-[#FFF9EE]'
                 }`}
               >
                 <span>{link.label}</span>
                 <span
                   className={`h-2 w-2 rounded-full transition-colors ${
-                    isActive ? 'bg-[#1F5A96]' : 'bg-[#1F5A96]/25'
+                    isActive ? 'bg-[#F59E0B]' : 'bg-[#062451]/25'
                   }`}
                 />
               </a>

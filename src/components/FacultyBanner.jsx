@@ -16,7 +16,7 @@ export default function FacultyBanner() {
           </div>
 
           <div className="md:col-span-7 md:border-l md:border-[#D4E2F2] md:pl-10">
-            <div className="flex h-10 w-10 items-center justify-center rounded-[10px] bg-white text-[#1F5A96] shadow-xs">
+            <div className="flex h-10 w-10 items-center justify-center rounded-[10px] border border-[#F59E0B]/25 bg-gradient-to-br from-white to-[#FFFBEB] text-[#D97706] shadow-xs">
               <GraduationCap className="h-5 w-5" />
             </div>
             <p className="mt-3.5 text-[14px] leading-[1.75] text-[#546478]">

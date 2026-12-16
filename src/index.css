@@ -49,20 +49,22 @@
 }
 
 .logo-gradient-text {
-  background: linear-gradient(135deg, #0b2a5b 0%, #1f5a96 52%, #3ba1f2 100%);
+  background: linear-gradient(135deg, #062451 0%, #1f5a96 52%, #e59400 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
 }
 
 .logo-gradient-btn {
-  background: linear-gradient(135deg, #0d356e 0%, #1f5a96 55%, #3495e6 100%);
+  background: linear-gradient(135deg, #062451 0%, #123d78 58%, #1f5a96 100%);
   color: #ffffff;
-  box-shadow: 0 10px 24px -8px rgba(31, 90, 150, 0.45);
+  border: 1px solid rgba(245, 158, 11, 0.38);
+  box-shadow: 0 10px 24px -8px rgba(6, 36, 81, 0.45);
 }
 
 .logo-gradient-btn:hover {
-  background: linear-gradient(135deg, #092754 0%, #184a7d 55%, #2784d4 100%);
+  background: linear-gradient(135deg, #04193b 0%, #0d3163 58%, #184a7d 100%);
+  border-color: rgba(245, 158, 11, 0.65);
 }
 
 @keyframes fadeUp {
@@ -202,7 +204,8 @@
   content: "";
   display: inline-block;
   width: 1.5rem;
-  height: 1px;
-  background-color: currentColor;
-  opacity: 0.6;
+  height: 2px;
+  border-radius: 9999px;
+  background: linear-gradient(90deg, #e59400, #fbbf24);
+  opacity: 0.95;
 }
